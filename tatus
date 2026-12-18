@@ -1,8 +1,0 @@
-[33m7bbeb5e[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Replace weak tests with new pytest suite
-[33mf40ffb3[m Handle missing and invalid uploads in app.py
-[33mffd963a[m Fix Pylint issues in model.py
-[33m0603cd7[m Add Pylint config and update CI workflow to Python 3.10
-[33m217a452[m Stop tracking cache and IDE files
-[33m81829cb[m Pin Werkzeug to fix Flask import error
-[33me3ae1f2[m Merge pull request #7 from Brian-Egona/Rajvi
-[33m66ae1fc[m Acceptance test cases
